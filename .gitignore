@@ -1,0 +1,11 @@
+/build-*/
+/artifacts/
+/outputs/
+/work/
+/release/
+/tools/
+/.idea/
+/.vscode/
+__pycache__/
+*.pyc
+*.log
